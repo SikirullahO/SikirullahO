@@ -1,6 +1,6 @@
 # Hi, I'm Oyewale Sikirullah Olamide 👋
 
-### Full-Stack Developer | Aspiring AI Engineer
+### Full-Stack Developer | AI Engineer
 
 I'm building on my full-stack development foundation to specialize in AI-powered applications that solve practical problems.
 
